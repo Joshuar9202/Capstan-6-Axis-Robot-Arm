@@ -1,5 +1,5 @@
 ---
-title: "6 Axis Robot Arm"
+title: "Capstan 6 Axis Robot Arm"
 author: "Joshua Rambiya"
 description: "Robot arm that uses 3 stepper motors for the base joints and 3 BLDCs with FOC for the wrist joints."
 created_at: "2026-10-10"
