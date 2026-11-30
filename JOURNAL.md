@@ -145,6 +145,19 @@ https://github.com/user-attachments/assets/d1159be4-3279-4785-ac05-504f4a913dcc
 
 **Total time spent: 5 hours 16 minutes**
 
+# November 29: Done.
+
+I'm going to try and ship once I get the documentation together. I'm not sure why anyone would try and recreate this, but here's some things that I would suggest to anyone that does want to try.
+- Use inelastic string. My string was way too stretchy so it has a backlash of about +- 15 degrees or something its bad.
+- Use paperclips bent into hooks to do the rigging. The rigging is the worst part of it all and the paperclips will make your life ten times easier.
+- Use superglue to stick the string. It works surprisingly well and it helps that it dries fast.
+- Expect to have to redo the rigging multiple times
+It was quite the project, one of the most ambitious projects I've done to date.
+
+<img width="532" height="1225" alt="image" src="https://github.com/user-attachments/assets/a43494fc-25fe-490b-bb59-779e41778b0b" />
+
+
+**Total time spent: 7 hours 39 minutes**
 
 
 
