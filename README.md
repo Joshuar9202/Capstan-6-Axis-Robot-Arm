@@ -24,11 +24,21 @@ The screws will come loose and its honestly a pain to assemble (should've design
 
 ## String
 This is by far the worst part of this entire build.
-
 ### Wrist
+Wrist rigging follows this diagram:
+<img width="466" height="375" alt="Screenshot 2026-11-30 at 9 11 40 PM" src="https://github.com/user-attachments/assets/9e7a2d8d-8413-4e81-82f2-e870f5df3b80" />
+Photo credit: IRIM LAB KOREATECH
+
+
+Notes:
+- The blue and red is technically the same string and so is the green and purple
+- In the image where the string wraps around the differential gear, I used another loop to add friction
+- **The two side motors need a few loops of extra string** so that the mechanism can actually move.
 
 ### Rolling Contact Joint (RCJ)
 This is the only string joint that hasn't broken yet surprisingly.
+
+
 
 ### Base
 
