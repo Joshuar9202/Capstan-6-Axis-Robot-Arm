@@ -37,11 +37,15 @@ Wrist rigging follows this diagram:
 
 Photo credit: IRIM LAB KOREATECH
 
+<img width="3560" height="4744" alt="20261202_200644" src="https://github.com/user-attachments/assets/d770d0ea-79eb-4403-a786-c3022faae65e" />
+
+<img width="3000" height="4000" alt="20261202_201128" src="https://github.com/user-attachments/assets/e111b3da-ce85-4d7e-bddf-5f4360b09cde" />
 
 Notes:
 - The blue and red is technically the same string and so is the green and purple
-- In the image where the string wraps around the differential gear, I used another loop to add friction
+- In the image where the string wraps around the differential gear, I used 2 loops to add friction
 - **The two side motors need a few loops of extra string** so that the mechanism can actually move.
+- It makes it much easier to move the string around if you use paperclips bent into hooks
 
 ### Rolling Contact Joint (RCJ)
 
@@ -58,6 +62,10 @@ This one is a bit tricky but again not too bad. Start with the motor unattached 
 
 
 ### Elbow
+
+<img width="3296" height="2547" alt="Assembly 1" src="https://github.com/user-attachments/assets/ff14a7e1-3cf0-48cc-b827-53f3f6e6360b" />
+
+Rigging follows this diagram
 
 ### Turret
 
