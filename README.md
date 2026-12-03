@@ -75,6 +75,15 @@ Rigging follows this diagram. The string wraps around the knobs pictured below
 
 This one is a bit tricky but again not too bad. Start with the motor unattached to the base and then wrap the string twice around the pulley. Then, with tension on the string so it doesn't come off the pulley, place the motor on top of the base mount and superglue one side of the string to the turret. Then while making sure the other side is taught, pull the string as tight as possible and superglue the rest. Finally put the screws in for the motor through the bottom. Test to make sure that the motor rotates with the turret.
 
+# Wiring
+Wiring is pretty straightforward according to the diagrams. I used a breadboard for the 3.3 volt and ground lines for the encoders and simpleFOCs. All electronics attach to the electronics mount that is in the CAD.
+
+<img width="1848" height="1064" alt="image" src="https://github.com/user-attachments/assets/7dc1bb84-ae54-4cad-80fc-2aeb6f79a9b2" />
+
+<img width="1848" height="1064" alt="image" src="https://github.com/user-attachments/assets/eb4258da-0b6c-47d1-9e52-b2478260a371" />
+
+Note on the stepper motors: selecting different step resolutions will change the numerical value for the range of the steppers in the code.
+
 # Code
 
 
