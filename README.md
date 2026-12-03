@@ -14,6 +14,12 @@ Demo Video: to be added
 
 
 # Build
+
+Naming Conventions for the joints (this is the same in the code:
+
+<img width="2547" height="3296" alt="Assembly 1(2)" src="https://github.com/user-attachments/assets/06b5b43e-4145-4468-919f-20a44de07012" />
+
+
 ## 3D Prints
 Everything 3D printed comes together exactly as it is in the CAD with M3 and M2 screws. I printed everything with the standard preset on orca slicer, nothing too fancy here. Most parts should also be able to print without supports.
 <img width="2547" height="3296" alt="Assembly 1" src="https://github.com/user-attachments/assets/73a2e4c9-e159-4c39-935b-44c97411ac01" />
@@ -38,11 +44,18 @@ Notes:
 - **The two side motors need a few loops of extra string** so that the mechanism can actually move.
 
 ### Rolling Contact Joint (RCJ)
-This is the only string joint that hasn't broken yet surprisingly.
 
+<img width="1083" height="1444" alt="image" src="https://github.com/user-attachments/assets/97638da3-8738-4eea-a70a-883f5be4cf44" />
 
+This is the only string joint that hasn't broken yet surprisingly.Its pretty easy to rig this part. Weave the thread up and down through the two discs. Similar to the rolling contact joints in this video: https://www.youtube.com/watch?v=TQiLLcumqDw
 
 ### Base
+
+
+<img width="3000" height="4000" alt="20261202_200931" src="https://github.com/user-attachments/assets/f7bcef11-361a-4bb9-ae7d-916099122616" />
+
+This one is a bit tricky but again not too bad. Start with the motor unattached to the base and then wrap the string twice around the pulley. Then, with tension on the string so it doesn't come off the pulley, place the motor on top of the base mount and superglue one side of the string to the turret. Then while making sure the other side is taught, pull the string as tight as possible and superglue the rest. Finally put the screws in for the motor through the bottom. Test to make sure that the motor rotates with the turret.
+
 
 ### Elbow
 
