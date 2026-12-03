@@ -55,7 +55,9 @@ This is the only string joint that hasn't broken yet surprisingly.Its pretty eas
 
 ### Base
 
+<img width="4000" height="3000" alt="20261202_200812" src="https://github.com/user-attachments/assets/bb7ea6d8-ef1f-42a8-80c9-2b9b02b30b38" />
 
+Rigging follows this picture. Stick one side of the string to the first link, then wrap it around the red base driving axle twice for added friction. Then stick the other side of the string to the other side of the first link. Use superglue for connections. 
 
 ### Elbow
 
@@ -74,6 +76,8 @@ Rigging follows this diagram. The string wraps around the knobs pictured below
 This one is a bit tricky but again not too bad. Start with the motor unattached to the base and then wrap the string twice around the pulley. Then, with tension on the string so it doesn't come off the pulley, place the motor on top of the base mount and superglue one side of the string to the turret. Then while making sure the other side is taught, pull the string as tight as possible and superglue the rest. Finally put the screws in for the motor through the bottom. Test to make sure that the motor rotates with the turret.
 
 # Code
+
+
 
 
 
