@@ -56,18 +56,22 @@ This is the only string joint that hasn't broken yet surprisingly.Its pretty eas
 ### Base
 
 
-<img width="3000" height="4000" alt="20261202_200931" src="https://github.com/user-attachments/assets/f7bcef11-361a-4bb9-ae7d-916099122616" />
-
-This one is a bit tricky but again not too bad. Start with the motor unattached to the base and then wrap the string twice around the pulley. Then, with tension on the string so it doesn't come off the pulley, place the motor on top of the base mount and superglue one side of the string to the turret. Then while making sure the other side is taught, pull the string as tight as possible and superglue the rest. Finally put the screws in for the motor through the bottom. Test to make sure that the motor rotates with the turret.
-
 
 ### Elbow
 
 <img width="3296" height="2547" alt="Assembly 1" src="https://github.com/user-attachments/assets/ff14a7e1-3cf0-48cc-b827-53f3f6e6360b" />
 
-Rigging follows this diagram
+<img width="3296" height="2547" alt="Assembly 1 (1)" src="https://github.com/user-attachments/assets/a15e2ad3-b6bf-4788-a9a6-c2f88395318c" />
+
+<img width="3000" height="4000" alt="20261202_201201" src="https://github.com/user-attachments/assets/0c013ce5-5035-46be-b896-8e5dd083d090" />
+
+Rigging follows this diagram. The string wraps around the knobs pictured below
 
 ### Turret
+
+<img width="3000" height="4000" alt="20261202_200931" src="https://github.com/user-attachments/assets/f7bcef11-361a-4bb9-ae7d-916099122616" />
+
+This one is a bit tricky but again not too bad. Start with the motor unattached to the base and then wrap the string twice around the pulley. Then, with tension on the string so it doesn't come off the pulley, place the motor on top of the base mount and superglue one side of the string to the turret. Then while making sure the other side is taught, pull the string as tight as possible and superglue the rest. Finally put the screws in for the motor through the bottom. Test to make sure that the motor rotates with the turret.
 
 # Code
 
