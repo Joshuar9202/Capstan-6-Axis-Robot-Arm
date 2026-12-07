@@ -88,10 +88,6 @@ Wiring is pretty straightforward according to the diagrams. I used a breadboard 
 
 Note on the stepper motors: selecting different step resolutions will change the numerical value for the range of the steppers in the code.
 
-# Code
-
-
-
 
 
 
