@@ -85,7 +85,17 @@ Wiring is pretty straightforward according to the diagrams. I used a breadboard 
 
 Note on the stepper motors: selecting different step resolutions will change the numerical value for the range of the steppers in the code.
 
+# Code
 
+The code has comments to help you along, but the only notable thing about it is the fact that I'm using version 2.3.4 of the simpleFOC library because when I tried the latest version (2.4.0) my motors didn't run at all, but they work fine on this version.
+
+# Credits
+
+Everything was custom made by me (Joshuar9202) alone. Inspired by https://www.youtube.com/watch?v=cjIVU-O5PHo
+
+## AI Usage Declaration
+
+AI was used minimally for debugging and determining pins for the hardware timers for the simpleFOCs.
 
 
 
