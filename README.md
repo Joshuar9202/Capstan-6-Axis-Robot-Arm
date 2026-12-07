@@ -10,7 +10,11 @@ Unique features:
 - Every joint is ultimately driven by string
 - Differential wrist
 
-Demo Video: to be added
+<img width="1333" height="1000" alt="image" src="https://github.com/user-attachments/assets/e3383929-a20a-4cb6-8ba0-be06d0130555" />
+
+Demo Video: 
+
+
 
 
 # Build
