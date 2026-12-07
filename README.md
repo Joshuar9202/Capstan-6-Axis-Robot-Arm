@@ -9,10 +9,7 @@ Unique features:
 - Rolling contact elbow joint so it can stow perfectly flat and extend perfectly flat as well.
 - Every joint is ultimately driven by string
 - Differential wrist
-
-Demo Video: 
-
-[![Watch the video](https://www.youtube.com/watch?v=L4Hjxcei7TY)](https://www.youtube.com/watch?v=L4Hjxcei7TY)
+See it in action: [![Demo Video](https://www.youtube.com/watch?v=L4Hjxcei7TY)](https://www.youtube.com/watch?v=L4Hjxcei7TY)
 
 <img width="1333" height="1000" alt="image" src="https://github.com/user-attachments/assets/e3383929-a20a-4cb6-8ba0-be06d0130555" />
 
