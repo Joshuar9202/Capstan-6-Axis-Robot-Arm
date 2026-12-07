@@ -16,13 +16,13 @@ See it in action: [![Demo Video](https://www.youtube.com/watch?v=L4Hjxcei7TY)](h
 
 # Build
 
-Naming Conventions for the joints (this is the same in the code:
+Naming Conventions for the joints (this is the same in the code):
 
 <img width="2547" height="3296" alt="Assembly 1(2)" src="https://github.com/user-attachments/assets/06b5b43e-4145-4468-919f-20a44de07012" />
 
 
 ## 3D Prints
-Everything 3D printed comes together exactly as it is in the CAD with M3 and M2 screws. I printed everything with the standard preset on orca slicer, nothing too fancy here. Most parts should also be able to print without supports.
+Everything 3D printed comes together exactly as it is in the CAD with M3 and M2 screws. I printed everything with the standard preset on orca slicer, nothing too fancy here. Most parts should also be able to print without supports. I used PLA for everything.
 <img width="2547" height="3296" alt="Assembly 1" src="https://github.com/user-attachments/assets/73a2e4c9-e159-4c39-935b-44c97411ac01" />
 
 Note on this part right here:
